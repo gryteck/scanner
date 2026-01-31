@@ -1,0 +1,14 @@
+.idea
+.vscode
+venv
+.env*
+.venv
+.coverage
+**/secrets.*
+**/__pycache__
+pytest.ini
+htmlcov
+**/*.pem
+**/*.crt
+creds.txt
+z*

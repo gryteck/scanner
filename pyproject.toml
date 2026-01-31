@@ -1,0 +1,13 @@
+[tool.isort]
+line_length = 120
+profile = "black"
+
+[tool.black]
+line-length = 120
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+indent-width = 4
+fix = true
+exclude = [".mypy_cache", ".pytest_cache", ".ruff_cache", ".venv"]
